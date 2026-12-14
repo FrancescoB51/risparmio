@@ -14,13 +14,14 @@
         <input type="number" placeholder="Risparmio"><br>
         <label>Inserisci l'obbiettivo di risparmio</label>
         <input type="number" placeholder="Obbiettivo"><br>
+        <button type="submit">Invia</button>
     </form>
 </body>
 </html>
 
 <?php 
     $stipendio=0;
-    
+
 
 
 
