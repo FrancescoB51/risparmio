@@ -8,12 +8,12 @@
 <body>
     <h1>Inserimento dati</h1>
     <form>
-        <label>Inserisci stipendio mensile:</label>
+        <label>Inserisci stipendio mensile:</label><br>
         <input type="number" placeholder="Stipendio"><br>
-        <label>Inserisci spese mensili</label>
+        <label>Inserisci spese mensili:</label><br>
         <input type="number" placeholder="Risparmio"><br>
-        <label>Inserisci l'obbiettivo di risparmio</label>
-        <input type="number" placeholder="Obbiettivo"><br>
+        <label>Inserisci l'obbiettivo di risparmio</label><br>
+        <input type="number" placeholder="Obbiettivo"><br><br>
         <button type="submit">Invia</button>
     </form>
 </body>
