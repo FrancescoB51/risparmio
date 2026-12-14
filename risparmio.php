@@ -41,8 +41,10 @@
 
     if($totale_accumulato==$obbiettivo){
         echo("Hai raggiunto l'obbiettivo di risparmio!");
-    }elseif($totale_accumulato!=$obbiettivo){
-
+    }elseif($totale_accumulato<$obbiettivo){
+        echo("Non hai raggiunto l'obbiettivo e ti mancano ".$mancanza."€");
+    }else{
+        echo("Hai superato la soglia dell'obbietivo e ti avanzano ".$avanzato."€");
     }
 
 
