@@ -11,7 +11,7 @@
         <label>Inserisci stipendio mensile:</label><br>
         <input type="number" placeholder="Stipendio" name="stipendio"><br>
         <label>Inserisci spese mensili:</label><br>
-        <input type="number" placeholder="Risparmio"name="risparmio"><br>
+        <input type="number" placeholder="Spese"name="spese"><br>
         <label>Inserisci l'obbiettivo di risparmio</label><br>
         <input type="number" placeholder="Obbiettivo"name="obbiettivo"><br><br>
         <button type="submit">Invia</button>
